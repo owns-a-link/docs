@@ -69,10 +69,10 @@ Each part of the filename (i.e., each subdomain label) must follow these rules:
 ```json
 {
   "owner": {
-    "username": "has-a-space"
+    "username": "owns-a-link"
   },
   "records": {
-    "CNAME": "has-a-space.github.io"
+    "CNAME": "owns-a-link.github.io"
   }
 }
 ```

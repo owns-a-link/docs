@@ -17,7 +17,7 @@ links:
     link: https://owns-a.link
     icon: globe
   - text: Register
-    link: https://github.com/has-a-space/register
+    link: https://github.com/owns-a-link/register
     icon: mark-github
     target: blank
   - text: Discord
@@ -25,7 +25,7 @@ links:
     icon: comment-discussion
     target: blank
 edit:
-  repo: "https://github.com/has-a-space/docs"
+  repo: "https://github.com/owns-a-link/docs"
   base: "/src"
   branch: "main"
   label: "Edit this page"
@@ -58,5 +58,5 @@ templating:
 footer:
   copyright: "&copy; {{ year }} owns-a.link. Based on the is-a.dev docs (GPL-3.0)."
   links:
-    - text: has-a-space/docs
-      link: https://github.com/has-a-space/docs
+    - text: owns-a-link/docs
+      link: https://github.com/owns-a-link/docs

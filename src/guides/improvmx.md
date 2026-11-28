@@ -12,7 +12,7 @@ This guide will walk you through the process of setting up ImprovMX with your ow
 ## Requirements
 
 1. You must have an ImprovMX account. If you don't have an ImprovMX account, please visit [their website](https://improvmx.com) and create an account.
-2. You should have already forked the [owns-a.link repository](https://github.com/has-a-space/register). If you haven't forked the repository, please make one by using [this link](https://github.com/has-a-space/register/fork).
+2. You should have already forked the [owns-a.link repository](https://github.com/owns-a-link/register). If you haven't forked the repository, please make one by using [this link](https://github.com/owns-a-link/register/fork).
 
 ## Creating the file
 
@@ -31,7 +31,7 @@ After you've made the file, it should look like this:
 }
 ```
 
-**After you've made the file, make a pull request to the [owns-a.link repository](https://github.com/has-a-space/register).**
+**After you've made the file, make a pull request to the [owns-a.link repository](https://github.com/owns-a-link/register).**
 
 ## Configuring
 

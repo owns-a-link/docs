@@ -20,7 +20,7 @@ After you've made sure that you meet these requirements, we can continue with th
 
 ## Making the owns-a.link domain
 
-Now, to make the file in the first place before making a pull request, you have to fork [our repository](https://github.com/has-a-space/register). You can click the link [here](https://github.com/has-a-space/register/fork) to do so.
+Now, to make the file in the first place before making a pull request, you have to fork [our repository](https://github.com/owns-a-link/register). You can click the link [here](https://github.com/owns-a-link/register/fork) to do so.
 
 After you've forked our repository, you can start making the file for your domain. To make the file, enter your fork of our repository (which you should already be there), enter the `domains` directory, also known as a folder, and create the file from there.
 
@@ -49,7 +49,7 @@ When you've made sure that you have the valid file format and the correct filena
 
 Assuming you know how GitHub works, it should be easy for you to make a pull request to our repository. For those who don't know how to make one, you can check [this guide from GitHub's documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) on how to do it.
 
-Before you create the pull request, make sure that you've read the [pull request template](https://github.com/has-a-space/register/blob/main/.github/PULL_REQUEST_TEMPLATE.md) and have completed it with the right information in order to save both your time and our (the maintainers') time.
+Before you create the pull request, make sure that you've read the [pull request template](https://github.com/owns-a-link/register/blob/main/.github/PULL_REQUEST_TEMPLATE.md) and have completed it with the right information in order to save both your time and our (the maintainers') time.
 
 !!!danger
 Please don't replace the pull request template with something else, since that could result in your pull request being closed instantly when a maintainer sees it. Please also add a preview of your website with both the link to your website and a screenshot of your website in the pull request description.

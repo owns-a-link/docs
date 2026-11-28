@@ -14,7 +14,7 @@ This guide will walk you through the process of setting up custom email in Zoho 
 ![](../media/zohomail/step_1.png)
 
 1. Visit the [Zoho Mail homepage](https://www.zoho.com/mail/), fill in the required details, and click **SIGN UP FOR FREE** to create your account. If you already have one, visit [here](https://www.zoho.com/mail/login.html) to login to your existing account.
-2. You must have an owns-a.link subdomain to set up and use Zoho Mail services. Learn more in our [GitHub repository](https://github.com/has-a-space/register).
+2. You must have an owns-a.link subdomain to set up and use Zoho Mail services. Learn more in our [GitHub repository](https://github.com/owns-a-link/register).
 3. A valid mobile number and an email address for verification purposes is **required** to access Zoho Mail.
 
 ## Verify your domain
@@ -36,7 +36,7 @@ After logging in to your Zoho Mail account, follow the steps given to verify you
 
    ![](../media/zohomail/step_5.png)
 
-   You need to copy the **TXT value / content** and create a new file or update an existing file, for example `your-domain.json`. After that, please open a pull request in [our repository](https://github.com/has-a-space/register) and **wait for the pull request to be merged**.
+   You need to copy the **TXT value / content** and create a new file or update an existing file, for example `your-domain.json`. After that, please open a pull request in [our repository](https://github.com/owns-a-link/register) and **wait for the pull request to be merged**.
 
    ```json
    {
@@ -113,7 +113,7 @@ After you verified your domain, you may see the **Setup Users** and **Setup Grou
    }
    ```
 
-   After you have done all, please create a pull request in [our repository](https://github.com/has-a-space/register) and wait for it to get merged.
+   After you have done all, please create a pull request in [our repository](https://github.com/owns-a-link/register) and wait for it to get merged.
 
 
 ## You're all set

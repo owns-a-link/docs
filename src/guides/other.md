@@ -13,6 +13,6 @@ Read the [domain file structure](../useful/domain-structure) and set up the reco
 
 ## Configuring your server
 
-After the pull request is merged, configure your server (apache, nginx, etc.) to work with `subdomain.owns-a.link`. If you are unsure how to configure your server, you can [create an issue](https://github.com/has-a-space/register/issues/new/choose) for support.
+After the pull request is merged, configure your server (apache, nginx, etc.) to work with `subdomain.owns-a.link`. If you are unsure how to configure your server, you can [create an issue](https://github.com/owns-a-link/register/issues/new/choose) for support.
 
 You should also include `subdomain.owns-a.link` in your ssl certificate to get rid of certificate errors.
