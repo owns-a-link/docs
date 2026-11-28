@@ -1,0 +1,39 @@
+---
+order: 1000
+icon: /media/replit.svg
+label: Replit
+tags: guides
+---
+
+# Setting up Replit with an owns-a.link subdomain
+
+## Creating a project
+
+Follow the instructions in the [Replit Workspace Guide](https://docs.replit.com/programming-ide/introduction-to-the-workspace#how-to-create-a-repl) on how to create a project.
+
+### Connect your Replit site to your owns-a.link subdomain
+
+Follow the instructions in the [Replit Custom Domains Guide](https://docs.replit.com/features/publishing/custom-domains#connect-a-domain-manually).
+
+Only follow the "Connect a domain manually" section, then return to this guide for the next steps.
+
+### Creating the domain file
+
+Create a JSON file inside `domains` directory (`domains/subdomain.json`) with the following content:
+
+**Note:** Do not add any TXT records, even if Replit instructs you to do so.
+
+```json
+{
+    "owner": {
+        "username": "your-github-username"
+    },
+    "records": {
+        "CNAME": "siteid.id.repl.co"
+    }
+}
+```
+
+## Finish
+
+Once your pull request has been merged you should be able to visit your new owns-a.link subdomain connected to your Replit site!

@@ -1,0 +1,165 @@
+<!-- _includes/head.html -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png" />
+
+<style>
+    /* Keep the service palette consistent with the website; html prefix outranks retype.css. */
+    html:root {
+        --badge-base: #eeeaff;
+        --badge-base-border: #dcd5ff;
+        --badge-base-border-hover: #c5bbff;
+        --badge-base-hover: #eeeaff;
+        --badge-base-text: #7359e8;
+        --badge-base-text-hover: #7359e8;
+        --badge-contrast: #171b18;
+        --badge-contrast-border: #171b18;
+        --badge-contrast-border-hover: #292634;
+        --badge-ghost-hover: #f5f4ee;
+        --badge-info-border: #7359e8;
+        --badge-info-border-hover: #b7adff;
+        --badge-info-text: #7359e8;
+        --badge-info-text-hover: #b7adff;
+        --badge-primary: #f0edff;
+        --badge-primary-border: #dcd5ff;
+        --badge-primary-border-hover: #c5bbff;
+        --badge-primary-hover: #f0edff;
+        --badge-primary-text: #5e49cf;
+        --badge-primary-text-hover: #5e49cf;
+        --base-100: color-mix(in srgb,#7359e8 var(--mix-100),#fff);
+        --base-200: color-mix(in srgb,#7359e8 var(--mix-200),#fff);
+        --base-300: color-mix(in srgb,#7359e8 var(--mix-300),#fff);
+        --base-400: color-mix(in srgb,#7359e8 var(--mix-400),#fff);
+        --base-50: color-mix(in srgb,#7359e8 var(--mix-50),#fff);
+        --base-600: color-mix(in srgb,#7359e8 var(--mix-600),#000);
+        --base-700: color-mix(in srgb,#7359e8 var(--mix-700),#000);
+        --base-800: color-mix(in srgb,#7359e8 var(--mix-800),#000);
+        --base-900: color-mix(in srgb,#7359e8 var(--mix-900),#000);
+        --base-item-bg-active: #eeeaff;
+        --base-item-bg-hover: #f6f4ff;
+        --base-link: #7359e8;
+        --base-link-hover: #5e49cf;
+        --base-text-strong: #171b18;
+        --body-link-decoration-color: #dcd5ff;
+        --body-link-decoration-color-hover: #b7adff;
+        --branding-label-border: #b7adff;
+        --button-base: #7359e8;
+        --button-base-hover: #8c77f7;
+        --button-base-text: #f6f4ff;
+        --button-contrast: #171b18;
+        --button-contrast-text: #f5f4ee;
+        --button-dark-text: #f5f4ee;
+        --button-ghost-hover: #eeecf5;
+        --button-info-border: #7359e8;
+        --button-info-border-hover: #b7adff;
+        --button-info-text: #7359e8;
+        --button-info-text-hover: #b7adff;
+        --button-light-text: #171b18;
+        --button-primary: #5e49cf;
+        --button-primary-hover: #8c77f7;
+        --button-primary-text: #f5f4ee;
+        --button-secondary-text: #f5f4ee;
+        --callout-base: #7359e8;
+        --callout-contrast-bg: #171b18;
+        --callout-contrast-border: #171b18;
+        --callout-dark: #171b18;
+        --callout-info: #b7adff;
+        --callout-primary: #5e49cf;
+        --footnote-popper-bg: #eeeaff;
+        --footnote-popper-border: #dcd5ff;
+        --footnote-popper-code-border: #dcd5ff;
+        --footnote-popper-link: #7359e8;
+        --footnote-popper-link-hover: #8c77f7;
+        --footnote-popper-ref-open-bg: #eeeaff;
+        --footnote-popper-ref-open-border: #dcd5ff;
+        --footnote-popper-ref-open-text: #7359e8;
+        --footnote-popper-text: #7359e8;
+        --gray-100: #f5f4ee;
+        --gray-150: #eeecf5;
+        --gray-200: #e2def1;
+        --gray-50: #f9f8ff;
+        --gray-800: #32313a;
+        --gray-850: #25242b;
+        --gray-900: #171b18;
+        --grid: #5e49cf;
+        --heading-text: #171b18;
+        --list-checked: #7359e8;
+        --nav-item-border-active: #7359e8;
+        --nav-item-button-active-hover: #dcd5ff;
+        --nav-item-text: #171b18;
+        --pager-bg-active: #7359e8;
+        --pager-bg-active-hover: #c5bbff;
+        --pager-bg-hover: #eeecf5;
+        --pager-border-active: #b7adff;
+        --pager-border-active-hover: #7359e8;
+        --pager-text: #7359e8;
+        --pager-text-hover: #7359e8;
+        --primary-100: color-mix(in srgb,#5e49cf var(--mix-100),#fff);
+        --primary-200: color-mix(in srgb,#5e49cf var(--mix-200),#fff);
+        --primary-300: color-mix(in srgb,#5e49cf var(--mix-300),#fff);
+        --primary-400: color-mix(in srgb,#5e49cf var(--mix-400),#fff);
+        --primary-50: color-mix(in srgb,#5e49cf var(--mix-50),#fff);
+        --primary-600: color-mix(in srgb,#5e49cf var(--mix-600),#000);
+        --primary-700: color-mix(in srgb,#5e49cf var(--mix-700),#000);
+        --primary-800: color-mix(in srgb,#5e49cf var(--mix-800),#000);
+        --primary-900: color-mix(in srgb,#5e49cf var(--mix-900),#000);
+        --search-highlight-bg: #eeeaff;
+        --search-result-active-ring: #dcd5ff;
+        --selection-bg: #dcd5ff;
+        --selector: #5e49cf;
+        --steps-step-number-bg: #7359e8;
+        --steps-step-number-border: #7359e8;
+        --tab-border-active: #7359e8;
+        --tab-text-active: #7359e8;
+        --tab-text-hover: #7359e8;
+        --toc-border-active: #7359e8;
+        --toc-text-active: #7359e8;
+        --toc-text-hover: #7359e8;
+    }
+
+    html.dark {
+        --badge-base-hover: #dcd5ff;
+        --badge-primary-hover: #dcd5ff;
+        --base-link-hover: #b7adff;
+        --body-link-decoration-color: #5e49cf;
+        --body-link-decoration-color-hover: #7359e8;
+        --branding-label-border: #7359e8;
+        --branding-label-text: #7359e8;
+        --footnote-popper-link-hover: #b7adff;
+        --footnote-popper-ref-open-bg: color-mix(in srgb,#eeeaff 90%,transparent);
+        --footnote-popper-ref-open-border: color-mix(in srgb,#dcd5ff 90%,transparent);
+        --pager-bg-active: #8c77f7;
+        --pager-bg-active-hover: #7359e8;
+        --pager-border-active: #5e49cf;
+        --pager-border-active-hover: #b7adff;
+        --search-highlight-bg: #5e49cf;
+        --selection-bg: #8c77f7;
+        --tab-border-active: #7359e8;
+        --tab-text-active: #7359e8;
+        --base-bg: #171b18;
+        --base-text: #f5f4ee;
+        --base-text-muted: #bdc0b7;
+    }
+
+    body,
+    .retype-markdown {
+        font-family: "DM Sans", system-ui, sans-serif;
+    }
+
+    code,
+    pre {
+        font-family: "IBM Plex Mono", monospace;
+    }
+
+    .retype-markdown h1,
+    .retype-markdown h2 {
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: 0.01em;
+    }
+
+    .retype-markdown h1 button,
+    .retype-markdown h2 button {
+        font-family: "DM Sans", system-ui, sans-serif;
+    }
+</style>
