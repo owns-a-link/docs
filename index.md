@@ -1,7 +1,7 @@
 ![](media/banner.png)
 
 # owns-a.link Documentation
-Find the guides, DNS file format, and answers you need to make your link yours. To contribute, visit the [documentation repository](https://github.com/has-a-space/docs) on GitHub.
+Find the guides, DNS file format, and answers you need to make your link yours. To contribute, visit the [documentation repository](https://github.com/owns-a-link/docs) on GitHub.
 
 ## How to Register
 For our Quick Start guide you can click [here](quickstart) to read it. You can also read about the domains' JSON file structure [here](useful/domain-structure).

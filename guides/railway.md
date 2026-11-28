@@ -34,4 +34,4 @@
 !!!
 
 - **If the PR has been merged, the DNS records will be updated in a few minutes.**
-- **If the PR has been merged but the DNS records haven't updated and you have waited 48 hours, [open a GitHub issue](https://github.com/has-a-space/register/issues/new/choose) or a help thread in the owns-a.link [Discord server](https://discord.gg/KFEN5E3PyR).**
+- **If the PR has been merged but the DNS records haven't updated and you have waited 48 hours, [open a GitHub issue](https://github.com/owns-a-link/register/issues/new/choose) or a help thread in the owns-a.link [Discord server](https://discord.gg/KFEN5E3PyR).**

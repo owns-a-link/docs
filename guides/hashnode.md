@@ -17,7 +17,7 @@ In this guide, you will learn how to accomplish this.
 1. Navigate to the **Domain** tab and enter your domain without the **www** or **https://** prefix in the text field provided. Then click on the **Update** button to proceed.
    ![Hashnode's Blog Domain Tab](https://cdn.hashnode.com/res/hashnode/image/upload/v1614937377176/0cwddAywO.png?auto=compress)
 
-1. Go to your fork of the `has-a-space/register` repository, edit your subdomain's JSON file, make sure you remove any old records, then add this to the `record` key and create a PR:
+1. Go to your fork of the `owns-a-link/register` repository, edit your subdomain's JSON file, make sure you remove any old records, then add this to the `record` key and create a PR:
 
 ```json
 "CNAME": "hashnode.network"
