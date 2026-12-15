@@ -77,7 +77,7 @@ We don't accept direct applications. Team members are **handpicked**, often base
 * If **your PR containing sensitive information has not been merged**, contact us immediately:
 
   * Email: [admin@owns-a.link](mailto:admin@owns-a.link)
-  * Discord: [our server](https://discord.gg/KFEN5E3PyR)
+  * Discord: [our server](https://discord.gg/My5juNFthX)
 
 * If your PR **has already been merged**, we cannot retroactively remove it.
 
